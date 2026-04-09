@@ -1,0 +1,52 @@
+[
+  {
+    "question": "Qual é a capital de Portugal?",
+    "options": ["Lisboa", "Porto", "Coimbra", "Faro", "Braga"],
+    "answer": "Lisboa"
+  },
+  {
+    "question": "Qual é o maior planeta do Sistema Solar?",
+    "options": ["Terra", "Marte", "Júpiter", "Saturno", "Vênus"],
+    "answer": "Júpiter"
+  },
+  {
+    "question": "Quem pintou a Mona Lisa?",
+    "options": ["Van Gogh", "Da Vinci", "Picasso", "Rembrandt", "Michelangelo"],
+    "answer": "Da Vinci"
+  },
+  {
+    "question": "Qual é a língua mais falada no mundo?",
+    "options": ["Inglês", "Espanhol", "Mandarim", "Hindi", "Árabe"],
+    "answer": "Mandarim"
+  },
+  {
+    "question": "Em que ano o homem pisou na Lua?",
+    "options": ["1965", "1969", "1972", "1959", "1975"],
+    "answer": "1969"
+  },
+  {
+    "question": "Qual é o elemento químico com símbolo O?",
+    "options": ["Ouro", "Oxigênio", "Ósmio", "Prata", "Hélio"],
+    "answer": "Oxigênio"
+  },
+  {
+    "question": "Qual é o rio mais longo do mundo?",
+    "options": ["Nilo", "Amazônia", "Yangtzé", "Mississippi", "Mekong"],
+    "answer": "Nilo"
+  },
+  {
+    "question": "Quem escreveu ‘Dom Quixote’?",
+    "options": ["Shakespeare", "Cervantes", "Tolstói", "Camões", "Homer"],
+    "answer": "Cervantes"
+  },
+  {
+    "question": "Qual é a capital do Japão?",
+    "options": ["Pequim", "Seul", "Tóquio", "Bangkok", "Osaka"],
+    "answer": "Tóquio"
+  },
+  {
+    "question": "Qual planeta é conhecido como Planeta Vermelho?",
+    "options": ["Marte", "Vênus", "Júpiter", "Mercúrio", "Saturno"],
+    "answer": "Marte"
+  }
+]
